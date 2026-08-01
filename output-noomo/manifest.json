@@ -1,0 +1,33 @@
+{
+  "targetUrl": "https://storytelling.noomoagency.com/",
+  "scraper": "fetch+firecrawl-markdown",
+  "scrapedAt": "2026-08-01T14:14:26.789Z",
+  "totalPages": 9,
+  "expectedPages": 9,
+  "routes": [
+    "/",
+    "/contacts",
+    "/cases/amd-ai-factory",
+    "/cases/coinbase-warriors",
+    "/cases/intel-ai-io",
+    "/cases/noomo-labs",
+    "/cases/noomo-valentime",
+    "/cases/salesforce-agentforce-360",
+    "/cases/vogue-business-archival"
+  ],
+  "pages": [
+    "https://storytelling.noomoagency.com/",
+    "https://storytelling.noomoagency.com/contacts",
+    "https://storytelling.noomoagency.com/cases/amd-ai-factory",
+    "https://storytelling.noomoagency.com/cases/coinbase-warriors",
+    "https://storytelling.noomoagency.com/cases/intel-ai-io",
+    "https://storytelling.noomoagency.com/cases/noomo-labs",
+    "https://storytelling.noomoagency.com/cases/noomo-valentime",
+    "https://storytelling.noomoagency.com/cases/salesforce-agentforce-360",
+    "https://storytelling.noomoagency.com/cases/vogue-business-archival"
+  ],
+  "failedPages": [],
+  "assetsDownloaded": 82,
+  "mirrorDir": "/Users/itsmrapon/Dev/web/crawl/output-noomo/mirror",
+  "serveCommand": "npm run serve:storytelling"
+}

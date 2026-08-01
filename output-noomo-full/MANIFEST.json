@@ -1,0 +1,50 @@
+{
+  "description": "Full mirror of Noomo websites",
+  "domains": [
+    "noomoagency.com",
+    "labs.noomoagency.com",
+    "storytelling.noomoagency.com"
+  ],
+  "pages": [
+    {
+      "url": "https://noomoagency.com/",
+      "domain": "noomoagency.com",
+      "filename": "index.html"
+    },
+    {
+      "url": "https://noomoagency.com/our-story",
+      "domain": "noomoagency.com",
+      "filename": "our-story/index.html"
+    },
+    {
+      "url": "https://noomoagency.com/?ref=labs",
+      "domain": "noomoagency.com",
+      "filename": "index-ref-labs.html"
+    },
+    {
+      "url": "https://labs.noomoagency.com/",
+      "domain": "labs.noomoagency.com",
+      "filename": "index.html"
+    },
+    {
+      "url": "https://labs.noomoagency.com/contact",
+      "domain": "labs.noomoagency.com",
+      "filename": "contact/index.html"
+    },
+    {
+      "url": "https://labs.noomoagency.com/work",
+      "domain": "labs.noomoagency.com",
+      "filename": "work/index.html"
+    }
+  ],
+  "downloadedAt": "2026-07-23T21:39:08.044Z",
+  "totalAssets": 60,
+  "instructions": {
+    "local": "Serve contents with: python3 -m http.server --directory ./output-noomo-full",
+    "urls": {
+      "noomoagency": "http://127.0.0.1:8000/noomoagency.com/",
+      "labs": "http://127.0.0.1:8000/labs.noomoagency.com/",
+      "index": "http://127.0.0.1:8000/mirror-index.html"
+    }
+  }
+}
